@@ -1,0 +1,9 @@
+id,name,age,salary
+1,Alice,30,60000
+2,Bob,28,55000
+3,Charlie,,70000
+4,Dave,35,NaN
+5,Ben,,80000
+6,Kate,35,20000
+7,Oteng,20,10000
+8,Isaac,20,45000

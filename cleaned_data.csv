@@ -1,0 +1,9 @@
+id,name,age,salary,category
+1,Alice,30.0,60000.0,Experienced
+2,Bob,28.0,55000.0,Young
+3,Charlie,28.0,70000.0,Young
+4,Dave,35.0,0.0,Experienced
+5,Ben,28.0,80000.0,Young
+6,Kate,35.0,20000.0,Experienced
+7,Oteng,20.0,10000.0,Young
+8,Isaac,20.0,45000.0,Young
